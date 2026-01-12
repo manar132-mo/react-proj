@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/react-proj/static/css/main.e17d91d8.css",
+    "main.js": "/react-proj/static/js/main.85b614e3.js",
+    "static/js/453.0b2de67d.chunk.js": "/react-proj/static/js/453.0b2de67d.chunk.js",
+    "static/media/proj1.png": "/react-proj/static/media/proj1.d4ece27731f5a851f9dc.png",
+    "static/media/proj4.png": "/react-proj/static/media/proj4.72b123548b9e1080aa32.png",
+    "static/media/proj2.png": "/react-proj/static/media/proj2.85d5af93f81a1bca87da.png",
+    "static/media/img10.webp": "/react-proj/static/media/img10.8d97b4c8e561062a5723.webp",
+    "static/media/proj3.png": "/react-proj/static/media/proj3.d28805b0086bd577a0df.png",
+    "static/media/header pic.png": "/react-proj/static/media/header pic.9b62ddb951d12c006c6f.png",
+    "static/media/portfolioplus-inc-vector-logo.png": "/react-proj/static/media/portfolioplus-inc-vector-logo.e877ddeea494a37670de.png",
+    "static/media/background pic.jpg": "/react-proj/static/media/background pic.2975624e0a3d6917e70c.jpg",
+    "index.html": "/react-proj/index.html",
+    "main.e17d91d8.css.map": "/react-proj/static/css/main.e17d91d8.css.map",
+    "main.85b614e3.js.map": "/react-proj/static/js/main.85b614e3.js.map",
+    "453.0b2de67d.chunk.js.map": "/react-proj/static/js/453.0b2de67d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e17d91d8.css",
+    "static/js/main.85b614e3.js"
+  ]
+}
