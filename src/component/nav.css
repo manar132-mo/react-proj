@@ -1,0 +1,44 @@
+.logo{
+ 
+ font-family: "Playwrite AU TAS", cursive;
+  font-optical-sizing: auto;
+  font-weight: 800px ;
+  font-style: normal;
+  font-size: 40px;
+  color: rgb(199, 199, 239);
+}
+.logo:hover{
+    color: rgb(89, 89, 220);
+}
+.nav-c{
+    background-color: rgba(86, 84, 84, 0.1) !important;
+    position: absolute;
+    width: 100%;
+
+}
+.navbar-nav{
+    margin-left: auto;
+}
+.nav-ul a{
+    font-size: 25px ;
+    margin-left: 10px !important;
+    color: rgb(199, 199, 239);
+}
+.nav-ul a:hover{
+    color: beige;
+    font-size: 25px;
+}
+.nav-ul a:focus{
+    color: beige;
+    font-size: 23px;
+}
+.nav-ul button{
+    background-color: rgb(199, 199, 239);
+    color: azure;
+    font-size: 20px;
+    margin-left: 20px;
+}
+.nav-ul button:hover{
+     background-color:beige;
+    color:  rgb(36, 36, 91);
+}

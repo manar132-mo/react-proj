@@ -1,0 +1,27 @@
+.c{
+    background-color: rgb(28, 40, 82);
+    width: 100%;
+    min-height: 400px;
+}
+.skills-section {
+    width: 70%;
+  background-color: #4a4a77;
+  color: #fff;
+  min-height: 350px;
+  margin: auto;
+}
+
+.outer-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  transition: background 0.3s ease;
+}
+
+.inner-circle {
+  width: 120px;
+  height: 120px;
+  background-color: #291c4c;
+  border-radius: 50%;
+  color: white;
+}

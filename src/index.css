@@ -1,0 +1,19 @@
+
+/* يشيل أي مسافات بيضاء افتراضية */
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0434; /* نفس لون الخلفية الداكن */
+}
+
+/* يخلي كل السكشنات تلزق ببعض */
+/* section {
+  margin: 0;
+  padding: 0;
+} */
+
+/* لو عندك Container أو Row فيها فراغات */
+/* .container, .row {
+  margin: 0 !important;
+  padding: 0 !important;
+} */

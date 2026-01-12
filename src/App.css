@@ -1,0 +1,73 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  height: 1000px !important;
+}
+.cont{
+    width: 100%;
+    height: 100vh;
+    background-image: url(./img/background\ pic.jpg);
+    background-repeat: no-repeat;
+    background-position: fixed;
+    background-size: cover;
+    justify-content: space-around;
+    align-items: center;
+}
+.head-cont{
+ padding: 100px;
+   color: bisque !important;
+   transform: translateY(20%);
+   margin-left: 100PX;
+}
+.head-p{
+  width: 600px ;
+  height: 80px ;
+   color: bisque !important;
+   font-size: 35PX;
+   background-color: rgba(0, 0, 0, 0.1);
+   text-align: center;
+   padding-top: 20PX;
+   border: 1px solid rgb(28, 115, 152);
+}
+.p-1{
+  font-size: 40px;
+  margin-bottom: 30px;
+
+}
+/* .h-cont{
+  height: 600px !important;
+} */
+.h-img{
+  /* transform: translateY(-10%); */
+  width: 400px;
+  height: auto;
+  animation: mover 2s  infinite   alternate;
+  transition: 3s  ease all;
+
+}
+@keyframes mover{
+  0%{
+    transform: translateY(-30px);
+  }
+  100%{
+    transform: translateY(0px);
+  }
+}
+.p-2{
+  width: 250px;
+  height: 60px;
+  background-color: rgba(121, 121, 224,0.1);
+  border: 1px solid rgb(72, 72, 175 );
+  font-size: 25px;
+}
+.p-2:hover {
+ /* margin-left: 5px; */
+ background-color: rgba(85, 110, 202,0.1);
+ padding-left: 6px;
+}
